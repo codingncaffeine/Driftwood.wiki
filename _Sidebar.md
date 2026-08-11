@@ -1,0 +1,17 @@
+**Driftwood handbook**
+
+- [[Home]]
+- [[Getting Started]]
+- [[Controls and Controller]]
+- [[Survival]]
+- [[Gathering, Tools and Mining]]
+- [[Crafting, Stations and Recipes]]
+- [[Farming and Animals]]
+- [[Combat, Equipment and Projectiles]]
+- [[World, Biomes and Fluids]]
+- [[Exploration and Trading]]
+- [[Magic and Progression]]
+- [[Packs, Skins and Audio]]
+- [[Saves and Recovery]]
+- [[Troubleshooting]]
+- [[Live Registry Reference]]

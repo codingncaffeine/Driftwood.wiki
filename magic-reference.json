@@ -1,0 +1,1263 @@
+{
+  "schema": 1,
+  "gameVersion": "0.0.5",
+  "levelCap": 20,
+  "preparedCapacity": 8,
+  "rankFormula": "min(4, 1 \u002B floor((level - 1) / 5))",
+  "spells": [
+    {
+      "id": "holy_might",
+      "name": "Holy Might",
+      "group": "Beacon Rites",
+      "target": "hostile",
+      "delivery": "instant",
+      "priceCopper": 1200,
+      "description": "Strike one hostile with concentrated sacred force.",
+      "flavour": "A clear light leaves nowhere for malice to hide.",
+      "wiki": "holy-might",
+      "icon": "spell_holy_might",
+      "audio": "magic/spell/holy_might",
+      "tags": [
+        "damage",
+        "direct",
+        "sacred"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 5,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 12,
+          "Cooldown": 3,
+          "CastTime": 0,
+          "Range": 18
+        },
+        {
+          "rank": 2,
+          "Primary": 8,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 13,
+          "Cooldown": 3,
+          "CastTime": 0,
+          "Range": 19
+        },
+        {
+          "rank": 3,
+          "Primary": 12,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 14,
+          "Cooldown": 3,
+          "CastTime": 0,
+          "Range": 20
+        },
+        {
+          "rank": 4,
+          "Primary": 17,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 15,
+          "Cooldown": 3,
+          "CastTime": 0,
+          "Range": 21
+        }
+      ]
+    },
+    {
+      "id": "quick_heal",
+      "name": "Quick Heal",
+      "group": "Beacon Rites",
+      "target": "self or ally",
+      "delivery": "cast",
+      "priceCopper": 1400,
+      "description": "Rapidly restore health to yourself or an allied player.",
+      "flavour": "Even a small kindness can turn a hard fight.",
+      "wiki": "quick-heal",
+      "icon": "spell_quick_heal",
+      "audio": "magic/spell/quick_heal",
+      "tags": [
+        "healing",
+        "ally",
+        "cast"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 6,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 16,
+          "Cooldown": 5,
+          "CastTime": 0.55,
+          "Range": 16
+        },
+        {
+          "rank": 2,
+          "Primary": 9,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 17,
+          "Cooldown": 5,
+          "CastTime": 0.5,
+          "Range": 17
+        },
+        {
+          "rank": 3,
+          "Primary": 13,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 18,
+          "Cooldown": 5,
+          "CastTime": 0.45,
+          "Range": 18
+        },
+        {
+          "rank": 4,
+          "Primary": 18,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 19,
+          "Cooldown": 5,
+          "CastTime": 0.4,
+          "Range": 19
+        }
+      ]
+    },
+    {
+      "id": "revive",
+      "name": "Revive",
+      "group": "Beacon Rites",
+      "target": "dead ally",
+      "delivery": "cast",
+      "priceCopper": 3000,
+      "description": "Return a dead allied player at a safe death-site position.",
+      "flavour": "The beacon remembers every traveller it has guided.",
+      "wiki": "revive",
+      "icon": "spell_revive",
+      "audio": "magic/spell/revive",
+      "tags": [
+        "healing",
+        "ally",
+        "revive"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 5,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 36,
+          "Cooldown": 45,
+          "CastTime": 3,
+          "Range": 8
+        },
+        {
+          "rank": 2,
+          "Primary": 8,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 34,
+          "Cooldown": 42,
+          "CastTime": 2.8,
+          "Range": 9
+        },
+        {
+          "rank": 3,
+          "Primary": 12,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 32,
+          "Cooldown": 39,
+          "CastTime": 2.6,
+          "Range": 10
+        },
+        {
+          "rank": 4,
+          "Primary": 16,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 30,
+          "Cooldown": 36,
+          "CastTime": 2.4,
+          "Range": 11
+        }
+      ]
+    },
+    {
+      "id": "holy_shield",
+      "name": "Holy Shield",
+      "group": "Beacon Rites",
+      "target": "self or ally",
+      "delivery": "instant",
+      "priceCopper": 2000,
+      "description": "Wrap yourself or an ally in a barrier that absorbs incoming damage.",
+      "flavour": "Hold fast behind a promise made visible.",
+      "wiki": "holy-shield",
+      "icon": "spell_holy_shield",
+      "audio": "magic/spell/holy_shield",
+      "tags": [
+        "shield",
+        "ally",
+        "effect"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 6,
+          "Secondary": 0,
+          "Duration": 8,
+          "Focus": 22,
+          "Cooldown": 14,
+          "CastTime": 0,
+          "Range": 14
+        },
+        {
+          "rank": 2,
+          "Primary": 10,
+          "Secondary": 0,
+          "Duration": 9,
+          "Focus": 23,
+          "Cooldown": 14,
+          "CastTime": 0,
+          "Range": 15
+        },
+        {
+          "rank": 3,
+          "Primary": 15,
+          "Secondary": 0,
+          "Duration": 10,
+          "Focus": 24,
+          "Cooldown": 14,
+          "CastTime": 0,
+          "Range": 16
+        },
+        {
+          "rank": 4,
+          "Primary": 21,
+          "Secondary": 0,
+          "Duration": 11,
+          "Focus": 25,
+          "Cooldown": 14,
+          "CastTime": 0,
+          "Range": 17
+        }
+      ]
+    },
+    {
+      "id": "root",
+      "name": "Root",
+      "group": "Beacon Rites",
+      "target": "hostile",
+      "delivery": "instant",
+      "priceCopper": 1600,
+      "description": "Bind one hostile in place until the effect ends or enough damage breaks it.",
+      "flavour": "The oldest roads know how to hold a trespasser.",
+      "wiki": "root",
+      "icon": "spell_root",
+      "audio": "magic/spell/root",
+      "tags": [
+        "control",
+        "root",
+        "direct"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 0,
+          "Secondary": 4,
+          "Duration": 3,
+          "Focus": 18,
+          "Cooldown": 12,
+          "CastTime": 0,
+          "Range": 16
+        },
+        {
+          "rank": 2,
+          "Primary": 0,
+          "Secondary": 5,
+          "Duration": 3.5,
+          "Focus": 19,
+          "Cooldown": 12,
+          "CastTime": 0,
+          "Range": 17
+        },
+        {
+          "rank": 3,
+          "Primary": 0,
+          "Secondary": 6,
+          "Duration": 4,
+          "Focus": 20,
+          "Cooldown": 12,
+          "CastTime": 0,
+          "Range": 18
+        },
+        {
+          "rank": 4,
+          "Primary": 0,
+          "Secondary": 7,
+          "Duration": 4.5,
+          "Focus": 21,
+          "Cooldown": 12,
+          "CastTime": 0,
+          "Range": 19
+        }
+      ]
+    },
+    {
+      "id": "summon_bones",
+      "name": "Summon Bones",
+      "group": "Gravecalling",
+      "target": "ground",
+      "delivery": "summon",
+      "priceCopper": 2200,
+      "description": "Call an owned skeleton servant that obeys the shared pet commands.",
+      "flavour": "Old bones still remember how to stand watch.",
+      "wiki": "summon-bones",
+      "icon": "spell_summon_bones",
+      "audio": "magic/spell/summon_bones",
+      "tags": [
+        "summon",
+        "pet",
+        "damage"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 20,
+          "Secondary": 4,
+          "Duration": 0,
+          "Focus": 28,
+          "Cooldown": 12,
+          "CastTime": 1.4,
+          "Range": 8
+        },
+        {
+          "rank": 2,
+          "Primary": 27,
+          "Secondary": 6,
+          "Duration": 0,
+          "Focus": 29,
+          "Cooldown": 12,
+          "CastTime": 1.3,
+          "Range": 8
+        },
+        {
+          "rank": 3,
+          "Primary": 35,
+          "Secondary": 8,
+          "Duration": 0,
+          "Focus": 30,
+          "Cooldown": 12,
+          "CastTime": 1.2,
+          "Range": 8
+        },
+        {
+          "rank": 4,
+          "Primary": 44,
+          "Secondary": 11,
+          "Duration": 0,
+          "Focus": 31,
+          "Cooldown": 12,
+          "CastTime": 1.1,
+          "Range": 8
+        }
+      ]
+    },
+    {
+      "id": "animate_zombie",
+      "name": "Animate Zombie",
+      "group": "Gravecalling",
+      "target": "ground",
+      "delivery": "summon",
+      "priceCopper": 2400,
+      "description": "Raise an owned zombie guard with rank-scaled health and toughness.",
+      "flavour": "The quiet earth lends one last pair of hands.",
+      "wiki": "animate-zombie",
+      "icon": "spell_animate_zombie",
+      "audio": "magic/spell/animate_zombie",
+      "tags": [
+        "summon",
+        "pet",
+        "guard"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 28,
+          "Secondary": 3,
+          "Duration": 0,
+          "Focus": 30,
+          "Cooldown": 14,
+          "CastTime": 1.6,
+          "Range": 8
+        },
+        {
+          "rank": 2,
+          "Primary": 38,
+          "Secondary": 5,
+          "Duration": 0,
+          "Focus": 31,
+          "Cooldown": 14,
+          "CastTime": 1.5,
+          "Range": 8
+        },
+        {
+          "rank": 3,
+          "Primary": 50,
+          "Secondary": 7,
+          "Duration": 0,
+          "Focus": 32,
+          "Cooldown": 14,
+          "CastTime": 1.4,
+          "Range": 8
+        },
+        {
+          "rank": 4,
+          "Primary": 64,
+          "Secondary": 9,
+          "Duration": 0,
+          "Focus": 33,
+          "Cooldown": 14,
+          "CastTime": 1.3,
+          "Range": 8
+        }
+      ]
+    },
+    {
+      "id": "fear",
+      "name": "Fear",
+      "group": "Gravecalling",
+      "target": "hostile",
+      "delivery": "instant",
+      "priceCopper": 1700,
+      "description": "Drive one hostile away and suspend its ordinary attack for a short time.",
+      "flavour": "A remembered grave can be louder than a battle cry.",
+      "wiki": "fear",
+      "icon": "spell_fear",
+      "audio": "magic/spell/fear",
+      "tags": [
+        "control",
+        "fear",
+        "direct"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 0,
+          "Secondary": 0,
+          "Duration": 3,
+          "Focus": 20,
+          "Cooldown": 15,
+          "CastTime": 0,
+          "Range": 15
+        },
+        {
+          "rank": 2,
+          "Primary": 0,
+          "Secondary": 0,
+          "Duration": 4,
+          "Focus": 21,
+          "Cooldown": 15,
+          "CastTime": 0,
+          "Range": 16
+        },
+        {
+          "rank": 3,
+          "Primary": 0,
+          "Secondary": 0,
+          "Duration": 5,
+          "Focus": 22,
+          "Cooldown": 15,
+          "CastTime": 0,
+          "Range": 17
+        },
+        {
+          "rank": 4,
+          "Primary": 0,
+          "Secondary": 0,
+          "Duration": 6,
+          "Focus": 23,
+          "Cooldown": 15,
+          "CastTime": 0,
+          "Range": 18
+        }
+      ]
+    },
+    {
+      "id": "draw_lifeforce",
+      "name": "Draw Lifeforce",
+      "group": "Gravecalling",
+      "target": "hostile",
+      "delivery": "channel",
+      "priceCopper": 2500,
+      "description": "Channel a life drain; each settled damage tick restores your health.",
+      "flavour": "Life travels every road, even the road unwillingly taken.",
+      "wiki": "draw-lifeforce",
+      "icon": "spell_draw_lifeforce",
+      "audio": "magic/spell/draw_lifeforce",
+      "tags": [
+        "damage",
+        "healing",
+        "channel",
+        "drain"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 2,
+          "Secondary": 2,
+          "Duration": 3,
+          "Focus": 24,
+          "Cooldown": 10,
+          "CastTime": 0.35,
+          "Range": 13
+        },
+        {
+          "rank": 2,
+          "Primary": 3,
+          "Secondary": 2,
+          "Duration": 3,
+          "Focus": 25,
+          "Cooldown": 10,
+          "CastTime": 0.3,
+          "Range": 14
+        },
+        {
+          "rank": 3,
+          "Primary": 4,
+          "Secondary": 3,
+          "Duration": 3,
+          "Focus": 26,
+          "Cooldown": 10,
+          "CastTime": 0.25,
+          "Range": 15
+        },
+        {
+          "rank": 4,
+          "Primary": 5,
+          "Secondary": 4,
+          "Duration": 3,
+          "Focus": 27,
+          "Cooldown": 10,
+          "CastTime": 0.2,
+          "Range": 16
+        }
+      ]
+    },
+    {
+      "id": "leech",
+      "name": "Leech",
+      "group": "Gravecalling",
+      "target": "hostile",
+      "delivery": "instant",
+      "priceCopper": 1800,
+      "description": "Afflict one hostile with a life-draining damage-over-time effect.",
+      "flavour": "A patient shadow drinks deepest.",
+      "wiki": "leech",
+      "icon": "spell_leech",
+      "audio": "magic/spell/leech",
+      "tags": [
+        "damage",
+        "healing",
+        "effect",
+        "drain"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 2,
+          "Secondary": 1,
+          "Duration": 6,
+          "Focus": 19,
+          "Cooldown": 10,
+          "CastTime": 0,
+          "Range": 15
+        },
+        {
+          "rank": 2,
+          "Primary": 3,
+          "Secondary": 2,
+          "Duration": 7,
+          "Focus": 20,
+          "Cooldown": 10,
+          "CastTime": 0,
+          "Range": 16
+        },
+        {
+          "rank": 3,
+          "Primary": 4,
+          "Secondary": 3,
+          "Duration": 8,
+          "Focus": 21,
+          "Cooldown": 10,
+          "CastTime": 0,
+          "Range": 17
+        },
+        {
+          "rank": 4,
+          "Primary": 5,
+          "Secondary": 4,
+          "Duration": 9,
+          "Focus": 22,
+          "Cooldown": 10,
+          "CastTime": 0,
+          "Range": 18
+        }
+      ]
+    },
+    {
+      "id": "lightning_streak",
+      "name": "Lightning Streak",
+      "group": "Tidecalling",
+      "target": "hostile",
+      "delivery": "instant",
+      "priceCopper": 1800,
+      "description": "Strike one hostile instantly with a bright streak of lightning.",
+      "flavour": "The storm chooses the shortest road.",
+      "wiki": "lightning-streak",
+      "icon": "spell_lightning_streak",
+      "audio": "magic/spell/lightning_streak",
+      "tags": [
+        "damage",
+        "direct",
+        "lightning"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 6,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 15,
+          "Cooldown": 5,
+          "CastTime": 0,
+          "Range": 18
+        },
+        {
+          "rank": 2,
+          "Primary": 10,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 16,
+          "Cooldown": 5,
+          "CastTime": 0,
+          "Range": 19
+        },
+        {
+          "rank": 3,
+          "Primary": 15,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 17,
+          "Cooldown": 5,
+          "CastTime": 0,
+          "Range": 20
+        },
+        {
+          "rank": 4,
+          "Primary": 21,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 18,
+          "Cooldown": 5,
+          "CastTime": 0,
+          "Range": 21
+        }
+      ]
+    },
+    {
+      "id": "ignite",
+      "name": "Ignite",
+      "group": "Tidecalling",
+      "target": "hostile",
+      "delivery": "instant",
+      "priceCopper": 1900,
+      "description": "Scorch one hostile instantly and apply the shared burning effect.",
+      "flavour": "A spark is merely a fire that has not decided yet.",
+      "wiki": "ignite",
+      "icon": "spell_ignite",
+      "audio": "magic/spell/ignite",
+      "tags": [
+        "damage",
+        "fire",
+        "burning",
+        "effect"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 3,
+          "Secondary": 2,
+          "Duration": 4,
+          "Focus": 18,
+          "Cooldown": 9,
+          "CastTime": 0,
+          "Range": 15
+        },
+        {
+          "rank": 2,
+          "Primary": 5,
+          "Secondary": 2,
+          "Duration": 5,
+          "Focus": 19,
+          "Cooldown": 9,
+          "CastTime": 0,
+          "Range": 16
+        },
+        {
+          "rank": 3,
+          "Primary": 7,
+          "Secondary": 3,
+          "Duration": 6,
+          "Focus": 20,
+          "Cooldown": 9,
+          "CastTime": 0,
+          "Range": 17
+        },
+        {
+          "rank": 4,
+          "Primary": 10,
+          "Secondary": 4,
+          "Duration": 7,
+          "Focus": 21,
+          "Cooldown": 9,
+          "CastTime": 0,
+          "Range": 18
+        }
+      ]
+    },
+    {
+      "id": "tree_of_life",
+      "name": "Tree of Life",
+      "group": "Tidecalling",
+      "target": "self or ally",
+      "delivery": "instant",
+      "priceCopper": 2100,
+      "description": "Sustain healing over time on yourself or an allied player.",
+      "flavour": "Green things endure by sharing what the rain gives.",
+      "wiki": "tree-of-life",
+      "icon": "spell_tree_of_life",
+      "audio": "magic/spell/tree_of_life",
+      "tags": [
+        "healing",
+        "ally",
+        "effect"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 2,
+          "Secondary": 0,
+          "Duration": 8,
+          "Focus": 21,
+          "Cooldown": 13,
+          "CastTime": 0,
+          "Range": 15
+        },
+        {
+          "rank": 2,
+          "Primary": 3,
+          "Secondary": 0,
+          "Duration": 9,
+          "Focus": 22,
+          "Cooldown": 13,
+          "CastTime": 0,
+          "Range": 16
+        },
+        {
+          "rank": 3,
+          "Primary": 4,
+          "Secondary": 0,
+          "Duration": 10,
+          "Focus": 23,
+          "Cooldown": 13,
+          "CastTime": 0,
+          "Range": 17
+        },
+        {
+          "rank": 4,
+          "Primary": 5,
+          "Secondary": 0,
+          "Duration": 11,
+          "Focus": 24,
+          "Cooldown": 13,
+          "CastTime": 0,
+          "Range": 18
+        }
+      ]
+    },
+    {
+      "id": "spirit_wolf",
+      "name": "Spirit Wolf",
+      "group": "Tidecalling",
+      "target": "ground",
+      "delivery": "summon",
+      "priceCopper": 2300,
+      "description": "Call a black-and-grey spirit wolf with bright blue eyes.",
+      "flavour": "Some trails are easier with moonlit paws beside you.",
+      "wiki": "spirit-wolf",
+      "icon": "spell_spirit_wolf",
+      "audio": "magic/spell/spirit_wolf",
+      "tags": [
+        "summon",
+        "pet",
+        "pursuit"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 22,
+          "Secondary": 4,
+          "Duration": 0,
+          "Focus": 29,
+          "Cooldown": 12,
+          "CastTime": 1.2,
+          "Range": 8
+        },
+        {
+          "rank": 2,
+          "Primary": 30,
+          "Secondary": 6,
+          "Duration": 0,
+          "Focus": 30,
+          "Cooldown": 12,
+          "CastTime": 1.1,
+          "Range": 8
+        },
+        {
+          "rank": 3,
+          "Primary": 39,
+          "Secondary": 9,
+          "Duration": 0,
+          "Focus": 31,
+          "Cooldown": 12,
+          "CastTime": 1,
+          "Range": 8
+        },
+        {
+          "rank": 4,
+          "Primary": 49,
+          "Secondary": 12,
+          "Duration": 0,
+          "Focus": 32,
+          "Cooldown": 12,
+          "CastTime": 0.9,
+          "Range": 8
+        }
+      ]
+    },
+    {
+      "id": "ice_shock",
+      "name": "Ice Shock",
+      "group": "Arcanistry",
+      "target": "hostile",
+      "delivery": "instant",
+      "priceCopper": 1700,
+      "description": "Hit one hostile instantly with concentrated cold.",
+      "flavour": "Winter needs no arrow to find exposed skin.",
+      "wiki": "ice-shock",
+      "icon": "spell_ice_shock",
+      "audio": "magic/spell/ice_shock",
+      "tags": [
+        "damage",
+        "direct",
+        "ice"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 5,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 14,
+          "Cooldown": 4,
+          "CastTime": 0,
+          "Range": 17
+        },
+        {
+          "rank": 2,
+          "Primary": 9,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 15,
+          "Cooldown": 4,
+          "CastTime": 0,
+          "Range": 18
+        },
+        {
+          "rank": 3,
+          "Primary": 13,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 16,
+          "Cooldown": 4,
+          "CastTime": 0,
+          "Range": 19
+        },
+        {
+          "rank": 4,
+          "Primary": 18,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 17,
+          "Cooldown": 4,
+          "CastTime": 0,
+          "Range": 20
+        }
+      ]
+    },
+    {
+      "id": "fire_bolt",
+      "name": "Fire Bolt",
+      "group": "Arcanistry",
+      "target": "hostile",
+      "delivery": "projectile",
+      "priceCopper": 2000,
+      "description": "Launch a fiery bolt through the authoritative projectile pool.",
+      "flavour": "Give the flame a direction and let it argue the rest.",
+      "wiki": "fire-bolt",
+      "icon": "spell_fire_bolt",
+      "audio": "magic/spell/fire_bolt",
+      "tags": [
+        "damage",
+        "fire",
+        "projectile"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 7,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 16,
+          "Cooldown": 4,
+          "CastTime": 0.45,
+          "Range": 22
+        },
+        {
+          "rank": 2,
+          "Primary": 11,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 17,
+          "Cooldown": 4,
+          "CastTime": 0.4,
+          "Range": 23
+        },
+        {
+          "rank": 3,
+          "Primary": 16,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 18,
+          "Cooldown": 4,
+          "CastTime": 0.35,
+          "Range": 24
+        },
+        {
+          "rank": 4,
+          "Primary": 22,
+          "Secondary": 0,
+          "Duration": 0,
+          "Focus": 19,
+          "Cooldown": 4,
+          "CastTime": 0.3,
+          "Range": 25
+        }
+      ]
+    },
+    {
+      "id": "gateway_rift",
+      "name": "Gateway Rift",
+      "group": "Arcanistry",
+      "target": "ground",
+      "delivery": "portal",
+      "priceCopper": 3200,
+      "description": "Open a temporary rift that returns each entrant to their own safe bind.",
+      "flavour": "Home is a place the world can be persuaded to remember.",
+      "wiki": "gateway-rift",
+      "icon": "spell_gateway_rift",
+      "audio": "magic/spell/gateway_rift",
+      "tags": [
+        "utility",
+        "portal",
+        "travel"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 0,
+          "Secondary": 0,
+          "Duration": 18,
+          "Focus": 38,
+          "Cooldown": 60,
+          "CastTime": 2.2,
+          "Range": 7
+        },
+        {
+          "rank": 2,
+          "Primary": 0,
+          "Secondary": 0,
+          "Duration": 22,
+          "Focus": 37,
+          "Cooldown": 57,
+          "CastTime": 2,
+          "Range": 8
+        },
+        {
+          "rank": 3,
+          "Primary": 0,
+          "Secondary": 0,
+          "Duration": 26,
+          "Focus": 36,
+          "Cooldown": 54,
+          "CastTime": 1.8,
+          "Range": 9
+        },
+        {
+          "rank": 4,
+          "Primary": 0,
+          "Secondary": 0,
+          "Duration": 30,
+          "Focus": 35,
+          "Cooldown": 51,
+          "CastTime": 1.6,
+          "Range": 10
+        }
+      ]
+    },
+    {
+      "id": "snare",
+      "name": "Snare",
+      "group": "Arcanistry",
+      "target": "hostile",
+      "delivery": "instant",
+      "priceCopper": 1600,
+      "description": "Slow one hostile without completely rooting it.",
+      "flavour": "A road can be made long without moving its end.",
+      "wiki": "snare",
+      "icon": "spell_snare",
+      "audio": "magic/spell/snare",
+      "tags": [
+        "control",
+        "slow",
+        "effect"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 0,
+          "Secondary": 65,
+          "Duration": 4,
+          "Focus": 16,
+          "Cooldown": 10,
+          "CastTime": 0,
+          "Range": 17
+        },
+        {
+          "rank": 2,
+          "Primary": 0,
+          "Secondary": 58,
+          "Duration": 5,
+          "Focus": 17,
+          "Cooldown": 10,
+          "CastTime": 0,
+          "Range": 18
+        },
+        {
+          "rank": 3,
+          "Primary": 0,
+          "Secondary": 51,
+          "Duration": 6,
+          "Focus": 18,
+          "Cooldown": 10,
+          "CastTime": 0,
+          "Range": 19
+        },
+        {
+          "rank": 4,
+          "Primary": 0,
+          "Secondary": 44,
+          "Duration": 7,
+          "Focus": 19,
+          "Cooldown": 10,
+          "CastTime": 0,
+          "Range": 20
+        }
+      ]
+    },
+    {
+      "id": "earth_elemental",
+      "name": "Earth Elemental",
+      "group": "Arcanistry",
+      "target": "ground",
+      "delivery": "summon",
+      "priceCopper": 2500,
+      "description": "Call a compact stone defender assembled at half player height.",
+      "flavour": "A small mountain is still a mountain when it stands between you and danger.",
+      "wiki": "earth-elemental",
+      "icon": "spell_earth_elemental",
+      "audio": "magic/spell/earth_elemental",
+      "tags": [
+        "summon",
+        "pet",
+        "defender",
+        "earth"
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "Primary": 32,
+          "Secondary": 3,
+          "Duration": 0,
+          "Focus": 31,
+          "Cooldown": 15,
+          "CastTime": 1.7,
+          "Range": 8
+        },
+        {
+          "rank": 2,
+          "Primary": 44,
+          "Secondary": 5,
+          "Duration": 0,
+          "Focus": 32,
+          "Cooldown": 15,
+          "CastTime": 1.6,
+          "Range": 8
+        },
+        {
+          "rank": 3,
+          "Primary": 58,
+          "Secondary": 7,
+          "Duration": 0,
+          "Focus": 33,
+          "Cooldown": 15,
+          "CastTime": 1.5,
+          "Range": 8
+        },
+        {
+          "rank": 4,
+          "Primary": 74,
+          "Secondary": 10,
+          "Duration": 0,
+          "Focus": 34,
+          "Cooldown": 15,
+          "CastTime": 1.4,
+          "Range": 8
+        }
+      ]
+    }
+  ],
+  "companions": [
+    {
+      "kind": "Bones",
+      "spell": "summon_bones",
+      "Name": "Bones",
+      "role": "Striker",
+      "Height": 1.85,
+      "Speed": 3.2,
+      "Reach": 2.1,
+      "Health": [
+        20,
+        27,
+        35,
+        44
+      ],
+      "Damage": [
+        4,
+        6,
+        8,
+        11
+      ],
+      "Toughness": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "Zombie",
+      "spell": "animate_zombie",
+      "Name": "Hollow",
+      "role": "Guard",
+      "Height": 1.9,
+      "Speed": 2.2,
+      "Reach": 2.2,
+      "Health": [
+        28,
+        38,
+        50,
+        64
+      ],
+      "Damage": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "Toughness": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "kind": "SpiritWolf",
+      "spell": "spirit_wolf",
+      "Name": "Spirit Wolf",
+      "role": "Pursuer",
+      "Height": 0.9,
+      "Speed": 4.1,
+      "Reach": 1.8,
+      "Health": [
+        22,
+        30,
+        39,
+        49
+      ],
+      "Damage": [
+        4,
+        6,
+        9,
+        12
+      ],
+      "Toughness": [
+        0,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "EarthElemental",
+      "spell": "earth_elemental",
+      "Name": "Earth Elemental",
+      "role": "Defender",
+      "Height": 0.9,
+      "Speed": 2,
+      "Reach": 1.65,
+      "Health": [
+        32,
+        44,
+        58,
+        74
+      ],
+      "Damage": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "Toughness": [
+        2,
+        3,
+        5,
+        7
+      ]
+    }
+  ]
+}

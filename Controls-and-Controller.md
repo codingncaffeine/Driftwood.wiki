@@ -1,0 +1,36 @@
+# Controls and controller
+
+> The spell controls below are development v0.0.5. Every key and discrete controller action can be rebound in Options.
+
+## Keyboard and mouse
+
+| Input | Action |
+| --- | --- |
+| W/A/S/D or arrows | Move |
+| Space / Ctrl / Shift | Jump / sneak / sprint |
+| Hold left / hold right | Mine or attack / place or use |
+| E or I | Player inventory |
+| B while a container is open | Fold the recipe book in or out |
+| R held | Spell cursor; mouse-look freezes, movement remains live |
+| Escape | Options |
+| F3 / F5 | Walk-or-fly test toggle / camera view |
+
+In a screen, arrows or W/A/S/D move the selection, Enter confirms, Tab changes sections, and the wheel scrolls long lists. Inventory left-click moves whole stacks; right-click takes half or places one. The map and player/skin previews use direct dragging.
+
+## Controller
+
+Controllers are discovered through SDL3 after the first frame appears and can hot-plug. The shipped magic-ready preset uses shoulders for break/use, triggers for spell banks, right-stick press for shield, and Back for camera view. Exact face labels follow the connected controller.
+
+| Input | Action |
+| --- | --- |
+| Left / right stick | Move / look |
+| South / east face | Jump / sneak |
+| West / north face | Swap hands / inventory |
+| Right / left shoulder | Break or attack / use or place |
+| Hold LT / RT | Prepared spells 1–4 / 5–8 on the face buttons |
+| D-pad left / right | Previous / next hotbar slot |
+| Hold D-pad up + right stick | Radial hotbar; release to choose |
+| Right-stick press | Raise shield |
+| Back / Menu | Camera view / options |
+
+While either spell bank is held, D-pad Up/Right/Down/Left commands a pet to Attack/Guard/Follow/Stop; Back chooses Go Away. If both triggers are held, the most recently pressed bank wins. Customized old layouts are preserved instead of silently rearranged.
