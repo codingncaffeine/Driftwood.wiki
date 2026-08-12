@@ -1,5 +1,5 @@
-<!-- Generated from Driftwood Core 0.0.5; edit mechanics in SpellCatalogue.cs. -->
-> **Development reference — Driftwood 0.0.5.** Values below are generated from the live game registry.
+<!-- Generated from Driftwood Core 0.3.0; edit mechanics in SpellCatalogue.cs. -->
+> **Release reference — Driftwood v0.3.0.** Values below are generated from the live game registry.
 
 # Companions and commands
 
@@ -13,11 +13,11 @@ Summon Bones, Animate Zombie, Spirit Wolf, and Earth Elemental share one command
 | Earth Elemental | Defender | 32 | 74 | 3 | 10 |
 
 - **Attack** engages the legal hostile under the owner's crosshair.
-- **Guard** anchors here, engages nearby hostiles, then returns.
-- **Follow** clears guard/stop and follows the owner.
-- **Stop** clears the target and waits passively.
+- **Guard** anchors here, engages nearby hostiles, then returns until its owner breaks the catch-up leash.
+- **Follow** clears guard/stay and trails the owner at about 4 blocks rather than crowding their feet.
+- **Stay** clears the target and waits passively. This is the only order that disables owner catch-up.
 - **Go Away** dismisses the pet without corpse, loot, coins, or XP.
 
 The non-modal panel shows portrait, name, role, Rank I–IV, exact health bar and numbers, and current command. Earth Elemental is an original irregular stone biped about half player height; Spirit Wolf has a black-and-grey coat and bright blue eyes.
 
-Hold the spell cursor and right-click the companion panel for its lock option. When unlocked, drag the decorated title strip; its bounded position is remembered. Guard and Follow automatically engage nearby hostiles, and a companion close to an incoming melee blow can intercept it.
+Hold the spell cursor and right-click the companion panel for its lock option. Drag its decorated title strip while unlocked; trying while locked opens that option instead of failing silently. Its bounded position is remembered. Guard and Follow automatically engage nearby hostiles, and a companion close to an incoming melee blow can intercept it. Unless told to Stay, a pet more than 12 blocks from its owner teleports to loaded, standable space beside them; the leash measures vertical cave separation as well as horizontal distance.

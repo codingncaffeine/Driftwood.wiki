@@ -1,5 +1,5 @@
-<!-- Generated from Driftwood Core 0.0.5; regenerate with --magic-reference. -->
-> **Development reference — Driftwood 0.0.5.** Counts below come from the live game registries.
+<!-- Generated from Driftwood Core 0.3.0; regenerate with --magic-reference. -->
+> **Release reference — Driftwood v0.3.0.** Counts below come from the live game registries.
 
 # Live registry reference
 
@@ -18,7 +18,7 @@ creature/drop, control, setting, structure, trade and magic identifiers are expo
 | Creature drop rules | 22 |
 | Authored site kinds | 5 |
 | Resident trade offers | 9 |
-| Keyboard actions | 27 |
+| Keyboard actions | 29 |
 | Controller actions | 15 |
 | Initial spells | 19 |
 

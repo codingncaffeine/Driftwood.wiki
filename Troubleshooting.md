@@ -21,8 +21,8 @@ Copy `%APPDATA%\Driftwood\worlds` before changing anything. The Saves screen sho
 
 ## Controls changed after an update
 
-Open the Controls or Controller tab. Exact old default controller layouts may migrate atomically to the spell-ready preset in development v0.0.5, while any customized layout is preserved and only receives genuinely unused new actions.
+Open the Controls or Controller tab. In v0.3.0, exact old default controller layouts may migrate atomically to the spell-ready preset, while any customized layout is preserved and only receives genuinely unused new actions.
 
 ## Reporting a reproducible fault
 
-Include the Driftwood version, world name or seed, what was expected, what occurred, and the smallest repeatable sequence. `Driftwood.exe --version`, `--audit --seed <seed>`, `--magic-check`, `--audio-check`, and `--ui-check` produce useful non-zero pass/fail receipts for development builds.
+Include the Driftwood version, world name or seed, what was expected, what occurred, and the smallest repeatable sequence. `Driftwood.exe --version`, `--audit --seed <seed>`, `--magic-check`, `--audio-check`, and `--ui-check` produce useful non-zero pass/fail receipts.

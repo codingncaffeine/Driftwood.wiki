@@ -1,6 +1,6 @@
 # Controls and controller
 
-> The spell controls below are development v0.0.5. Every key and discrete controller action can be rebound in Options.
+> These controls apply to Driftwood v0.3.0. Every key and discrete controller action can be rebound in Options.
 
 ## Keyboard and mouse
 
@@ -11,11 +11,13 @@
 | Hold left / hold right | Mine or attack / place or use |
 | E or I | Player inventory |
 | B while a container is open | Fold the recipe book in or out |
+| M | Open or close the explored-world map |
 | R held | Spell cursor; mouse-look freezes, movement remains live |
 | Escape | Options |
 | F3 / F5 | Walk-or-fly test toggle / camera view |
+| Tilde (`) | Fast developer no-clip flight and nearest-Driftstead guide |
 
-In a screen, arrows or W/A/S/D move the selection, Enter confirms, Tab changes sections, and the wheel scrolls long lists. Inventory left-click moves whole stacks; right-click takes half or places one. The map and player/skin previews use direct dragging.
+In a screen, arrows or W/A/S/D move the selection, Enter confirms, Tab changes sections, and the wheel scrolls long lists. Inventory left-click moves whole stacks; right-click takes half or places one. The map and player/skin previews use direct dragging. On the map, left-click places or moves one saved waypoint and right-click clears it.
 
 ## Controller
 

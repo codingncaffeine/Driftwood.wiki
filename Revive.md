@@ -1,11 +1,11 @@
-<!-- Generated from Driftwood Core 0.0.5; edit mechanics in SpellCatalogue.cs. -->
-> **Development reference — Driftwood 0.0.5.** Values below are generated from the live game registry.
+<!-- Generated from Driftwood Core 0.3.0; edit mechanics in SpellCatalogue.cs. -->
+> **Release reference — Driftwood v0.3.0.** Values below are generated from the live game registry.
 
 # Revive
 
 Return a dead allied player at a safe death-site position.
 
-Revive only accepts a dead allied player. It never targets a living player, a creature, or the caster while alive. The host returns the ally once at the safe loaded death position or nearest safe point. The current single-player build has no eligible ally; this host-authority contract becomes reachable through P12 co-op.
+Revive only accepts a dead allied player. It never targets a living player, a creature, or the caster while alive. The host returns the ally once at the safe loaded death position or nearest safe point. The current single-player release has no eligible ally; this host-authority contract becomes reachable with future multiplayer support.
 
 | Rank | health on return | Secondary | Duration | Focus | Cast | Cooldown | Range |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

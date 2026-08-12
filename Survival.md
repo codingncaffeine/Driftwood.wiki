@@ -6,7 +6,7 @@ Water supports swimming and drains breath while the head is submerged. The breat
 
 Falling becomes dangerous beyond the safe distance. Sneaking prevents walking over an unsupported ledge. Climbable blocks, water and careful excavation make depth safer than a straight shaft.
 
-Beds work after dark. Sleeping advances the world to morning and records that bed as the return point; if the bed is later gone, Driftwood says so and falls back to the world spawn. Ordinary death does not remove character levels in development v0.0.5.
+Beds work after dark. Sleeping advances the world to morning and records that bed as the return point; if the bed is later gone, Driftwood says so and falls back to the world spawn. Ordinary death does not remove character levels.
 
 Hostiles prefer darkness and enclosed underground space. Light and a visible route to the sky are separate checks, so a cave remains a cave at noon and a meadow does not become a cave at midnight. Undead caught in daylight burn.
 

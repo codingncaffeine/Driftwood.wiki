@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gameVersion": "0.0.5",
+  "gameVersion": "0.3.0",
   "generatedFrom": "Driftwood Core registries",
   "counts": {
     "blocks": 1550,
@@ -11,7 +11,7 @@
     "creatureDropRules": 22,
     "structures": 5,
     "tradeOffers": 9,
-    "keyboardActions": 27,
+    "keyboardActions": 29,
     "controllerActions": 15,
     "spells": 19
   },
@@ -34,8 +34,9 @@
     "GodRays": true,
     "Bloom": true,
     "TemporalAntialiasing": true,
-    "CompanionWindowLocked": true,
-    "SpellbookWindowLocked": true
+    "CompanionWindowLocked": false,
+    "SpellbookWindowLocked": false,
+    "SpellBarWindowLocked": false
   },
   "controls": {
     "keyboard": [
@@ -100,6 +101,12 @@
         "secondary": "E"
       },
       {
+        "action": "OpenMap",
+        "label": "map",
+        "primary": "M",
+        "secondary": ""
+      },
+      {
         "action": "OpenOptions",
         "label": "options",
         "primary": "Escape",
@@ -115,6 +122,12 @@
         "action": "ToggleFly",
         "label": "walk or fly",
         "primary": "F3",
+        "secondary": ""
+      },
+      {
+        "action": "ToggleDeveloper",
+        "label": "developer flight",
+        "primary": "GraveAccent",
         "secondary": ""
       },
       {

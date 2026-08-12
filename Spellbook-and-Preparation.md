@@ -1,5 +1,5 @@
-<!-- Generated from Driftwood Core 0.0.5; edit mechanics in SpellCatalogue.cs. -->
-> **Development reference — Driftwood 0.0.5.** Values below are generated from the live game registry.
+<!-- Generated from Driftwood Core 0.3.0; edit mechanics in SpellCatalogue.cs. -->
+> **Release reference — Driftwood v0.3.0.** Values below are generated from the live game registry.
 
 # Spellbook and preparation
 
@@ -13,4 +13,4 @@ On controller, hold the left trigger for prepared slots 1–4 or the right trigg
 
 All spells use renewable Focus, simulation-time cooldowns, range and line-of-sight preflight. Invalid targets spend nothing. Driftwood uses no spell reagents, ammunition, class gates, purchased ranks, or appearance-changing spell forms.
 
-The spellbook has a decorated movable frame. Right-click it, choose **unlock window**, and drag the title border; right-click again to lock it against accidental movement. The position is remembered between sessions.
+The spellbook and eight-slot spell bar have decorated movable frames. Hold the spell cursor for the world-space bar. Drag an unlocked title/grip to move it; right-click either frame to lock or unlock it. A drag attempted while locked opens the unlock action instead of failing silently. New layouts begin unlocked, and all positions and lock choices are remembered between sessions.

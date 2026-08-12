@@ -6,6 +6,6 @@ Pack support includes block/item textures, many model and blockstate forms, anim
 
 The Skins screen keeps a local `%APPDATA%\Driftwood\skins` shelf and previews classic or slim arms on the live layered player model. Community/provider images remain previews until explicitly downloaded and used. Driftwood's own skin remains the fallback.
 
-The Audio screen imports local sound packs or browses Modrinth. Archives keep the author's license and are not redistributed by Driftwood. Sparse semantic layering lets a partial pack replace only what it owns. Development v0.0.5 embeds deterministic original fallback audio for progression, every spell and portal event, commands, and identity-specific movement/idle/combat states for all four pets.
+The Audio screen imports local sound packs or browses Modrinth. Archives keep the author's license and are not redistributed by Driftwood. Sparse semantic layering lets a partial pack replace only what it owns. Driftwood embeds deterministic original fallback audio for progression, every spell and portal event, commands, and identity-specific movement/idle/combat states for all four pets.
 
 See the repository README for command-line coverage and pack-audit tools.

@@ -1,6 +1,6 @@
 # Driftwood player handbook
 
-> **Release:** v0.0.4 early pre-alpha. **Development:** v0.0.5 includes the P10.5 progression and magic system documented here. Development pages describe the next build until v0.0.5 is published.
+> **Current release:** [v0.3.0 — Magic, Exploration & Visuals](https://github.com/codingncaffeine/Driftwood/releases/tag/v0.3.0). This is Driftwood's first full GitHub release rather than a prerelease.
 
 Driftwood is an open-world survival crafting game built from scratch in C# and OpenGL. A new world begins with empty hands: gather materials, make tools and stations, build, explore, fight, farm, and return to the same saved world later.
 
@@ -18,7 +18,7 @@ Driftwood is an open-world survival crafting game built from scratch in C# and O
 - [[Combat, Equipment and Projectiles]]
 - [[World, Biomes and Fluids]]
 - [[Exploration and Trading]]
-- [[Magic and Progression]] — development v0.0.5
+- [[Magic and Progression]]
 - [[Packs, Skins and Audio]]
 - [[Saves and Recovery]]
 - [[Troubleshooting]]
