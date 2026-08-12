@@ -1,11 +1,9 @@
 # Packs, skins and audio
 
-Texture packs are sparse overrides. Driftwood retains its own art for anything a pack does not carry and reads folders, ZIPs and packaged Java/Bedrock-style layouts without unpacking them. The Packs screen keeps a local shelf, can search verified Modrinth metadata, and shows compatibility, coverage, author, license, size and dependencies before an explicit download or update.
+Driftwood always keeps complete built-in art and its owned audio fallback. Player-selected packs and skins live in separate per-user shelves, remain under their authors' licenses, and override only what they carry.
 
-Pack support includes block/item textures, many model and blockstate forms, animated textures, interface sprites, bitmap fonts, sky/weather images, standard sound mappings and optional normal/material/emissive companions. Unsupported extensions are named rather than guessed. Downloads stream to bounded temporary files, verify size and SHA-512, inspect paths and install atomically.
+- [[Texture Packs]] — supported layouts, models, materials, compatibility outcomes, Modrinth downloads and pack-audit tools.
+- [[Skins]] — local and online skin shelves, classic/slim models and layered previews.
+- [[Audio and Sound Packs]] — sparse sound layering, licenses, verified downloads, safety limits and decode checks.
 
-The Skins screen keeps a local `%APPDATA%\Driftwood\skins` shelf and previews classic or slim arms on the live layered player model. Community/provider images remain previews until explicitly downloaded and used. Driftwood's own skin remains the fallback.
-
-The Audio screen imports local sound packs or browses Modrinth. Archives keep the author's license and are not redistributed by Driftwood. Sparse semantic layering lets a partial pack replace only what it owns. Driftwood embeds deterministic original fallback audio for progression, every spell and portal event, commands, and identity-specific movement/idle/combat states for all four pets.
-
-See the repository README for command-line coverage and pack-audit tools.
+Downloads are bounded, hash-verified and explicit. Third-party archives are never committed to Driftwood or silently redistributed with a release.

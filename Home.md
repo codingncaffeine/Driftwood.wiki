@@ -17,11 +17,21 @@ Driftwood is an open-world survival crafting game built from scratch in C# and O
 - [[Farming and Animals]]
 - [[Combat, Equipment and Projectiles]]
 - [[World, Biomes and Fluids]]
+- [[Creatures and Spawning]]
 - [[Exploration and Trading]]
+- [[Graphics and Effects]]
 - [[Magic and Progression]]
 - [[Packs, Skins and Audio]]
 - [[Saves and Recovery]]
 - [[Troubleshooting]]
 - [[Live Registry Reference]] — generated build data behind the handbook
 
-The [release page](https://github.com/codingncaffeine/Driftwood/releases) carries the current self-contained Windows build. The [source repository](https://github.com/codingncaffeine/Driftwood) carries development code and reproducible audit commands.
+## Customization and development
+
+- [[Texture Packs]]
+- [[Skins]]
+- [[Audio and Sound Packs]]
+- [[Command Line Reference]]
+- [[Developer Tools and Architecture]]
+
+The [release page](https://github.com/codingncaffeine/Driftwood/releases) carries the current self-contained Windows build. The [source repository](https://github.com/codingncaffeine/Driftwood) carries the concise game overview and source code; detailed documentation lives here in the handbook.

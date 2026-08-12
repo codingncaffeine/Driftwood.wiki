@@ -19,6 +19,8 @@
 
 In a screen, arrows or W/A/S/D move the selection, Enter confirms, Tab changes sections, and the wheel scrolls long lists. Inventory left-click moves whole stacks; right-click takes half or places one. The map and player/skin previews use direct dragging. On the map, left-click places or moves one saved waypoint and right-click clears it.
 
+Tilde toggles the developer no-clip flight used to inspect distant content. It travels at 64 blocks per second or 256 while Shift is held; Space and Ctrl move vertically, and Alt provides precision movement. Its corner guide shows coordinates and the nearest Driftstead's bearing, distance and target coordinates. Descend to safe space before toggling it off to return the walking body to the camera.
+
 ## Controller
 
 Controllers are discovered through SDL3 after the first frame appears and can hot-plug. The shipped magic-ready preset uses shoulders for break/use, triggers for spell banks, right-stick press for shield, and Back for camera view. Exact face labels follow the connected controller.
