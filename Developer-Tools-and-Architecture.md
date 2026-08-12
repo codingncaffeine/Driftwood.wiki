@@ -20,7 +20,7 @@ build-release.bat
 dotnet build Driftwood.sln -c Release
 ```
 
-`publish-release.bat` builds Release, publishes one self-contained Windows x64 executable, verifies its GUI identity and bundled native dependencies, runs every release gate, then creates a versioned ZIP and SHA-256 file under `artifacts`.
+`publish-release.bat` builds Release, publishes one self-contained Windows x64 executable, verifies its GUI identity and bundled native dependencies, runs every release gate, then creates a versioned ZIP and SHA-256 file under `artifacts`. Run it once after a complete change batch, immediately before publishing that batch.
 
 ## World and subsystem checks
 
@@ -49,7 +49,7 @@ Driftwood.exe --bench --uploads 1
 Driftwood.exe --bench --stall 20
 ```
 
-The headless audit cannot prove pixels reach the framebuffer. `--ui-check` opens every deterministic interface state and reads pixels back; the release gate runs it at 1×, 2× and 3× UI scales. `--shot` captures held-item, camera and sword/shield poses for visual review. Combining it with `--ui-check` writes the UI states too.
+The simulation audit cannot prove pixels reach the framebuffer. `--ui-check` renders every deterministic interface state through the real OpenGL path in a hidden window and reads its pixels back; it never appears on the desktop or takes focus. The release gate runs it at 1×, 2× and 3× UI scales. `--shot` captures held-item, camera and sword/shield poses for visual review. Combining it with `--ui-check` writes the hidden UI states too.
 
 `--bench` waits for streaming to settle and flies a fixed path while reporting frame-time behavior. `--uploads` constrains chunk uploads. `--stall` injects a known hitch so the benchmark can prove its wall-clock gates see it; frame percentiles alone can hide a small number of expensive frames on a very fast machine.
 

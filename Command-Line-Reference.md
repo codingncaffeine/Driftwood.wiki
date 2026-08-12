@@ -50,7 +50,7 @@ See [[Texture Packs]], [[Skins]], [[Audio and Sound Packs]] and [[Creatures and 
 
 | Option | Meaning |
 | --- | --- |
-| `--ui-check` | Open every deterministic interface state and validate framebuffer pixels. |
+| `--ui-check` | Render every deterministic interface state in a hidden OpenGL window and validate framebuffer pixels without showing or focusing a desktop window. |
 | `--shot <folder>` | Capture held-item, camera and sword/shield poses; with `--ui-check`, capture UI states. |
 | `--bench [seconds]` | Fly a fixed path after streaming settles and report frame-time behavior. |
 | `--uploads <n>` | Limit chunk uploads per frame, including during a benchmark. |
