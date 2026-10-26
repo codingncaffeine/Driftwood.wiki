@@ -1,5 +1,5 @@
-<!-- Generated from Driftwood Core 0.3.0; edit mechanics in SpellCatalogue.cs. -->
-> **Release reference — Driftwood v0.3.0.** Values below are generated from the live game registry.
+<!-- Generated from Driftwood Core 0.7.1; edit mechanics in SpellCatalogue.cs. -->
+> **Release reference — Driftwood v0.7.1.** Values below are generated from the live game registry.
 
 # Progression and statistics
 

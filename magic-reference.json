@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gameVersion": "0.3.0",
+  "gameVersion": "0.7.1",
   "levelCap": 20,
   "preparedCapacity": 8,
   "rankFormula": "min(4, 1 \u002B floor((level - 1) / 5))",

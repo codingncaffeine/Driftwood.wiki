@@ -1,6 +1,6 @@
 # Skins
 
-The Skins screen keeps a per-user shelf at `%APPDATA%\Driftwood\skins`. It accepts standard 64×64 PNG skins and older 64×32 sheets, with classic or slim arms remembered for each installed skin. Driftwood's own painted skin remains the fallback if a selected file is missing or invalid.
+The Skins screen keeps a per-user shelf at `~/.local/share/Driftwood/skins` (on Windows, `%APPDATA%\Driftwood\skins`). It accepts standard 64×64 PNG skins and older 64×32 sheets, with classic or slim arms remembered for each installed skin. Driftwood's own painted skin remains the fallback if a selected file is missing or invalid.
 
 **My Skins** previews the real layered player model with idle pose, outer skin layers, armor and both held items. Drag the model or use its controls to rotate it. Choosing a skin updates the inventory figure and world player immediately.
 
@@ -9,8 +9,8 @@ The Skins screen keeps a per-user shelf at `%APPDATA%\Driftwood\skins`. It accep
 The command-line form uses the same shelf:
 
 ```text
-Driftwood.exe --skin C:\skins\somebody.png
-Driftwood.exe --skin C:\skins\somebody.png --skin-model classic
+./Driftwood --skin ~/skins/somebody.png
+./Driftwood --skin ~/skins/somebody.png --skin-model classic
 ```
 
 No community skin is bundled with Driftwood. See [[Packs, Skins and Audio]] for the customization overview.

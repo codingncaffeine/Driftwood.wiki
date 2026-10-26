@@ -8,7 +8,7 @@ The final image supports depth-occluded sun shafts, exposure, restrained half-re
 
 Water reads the opaque color and depth captured immediately before its pass. Shallow shores refract gently, depth absorbs color, and bounded screen-space reflections use visible terrain or fall back to the horizon without recursively sampling water.
 
-Texture packs may supply normal or height maps, roughness or specular maps, metalness or Bedrock MER maps, and emissive companions. Missing material layers receive neutral fallbacks. Standard pack paths may also replace the sun, moon, rain and snow; multi-phase moon sheets are cropped to one phase instead of squeezed into a disc. Clear, rain and snow intervals are seeded and transition rather than switching instantly.
+Texture packs may supply normal or height maps, roughness or specular maps, metalness or combined metal/emissive/roughness maps, and emissive companions. Missing material layers receive neutral fallbacks. Standard pack paths may also replace the sun, moon, rain and snow; multi-phase moon sheets are cropped to one phase instead of squeezed into a disc. Clear, rain and snow intervals are seeded and transition rather than switching instantly.
 
 ## Particles and interaction feedback
 

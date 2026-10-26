@@ -1,6 +1,6 @@
 # Command-line reference
 
-Run `Driftwood.exe --help` for the exact reference shipped by the current build. Options below are useful for custom launches, automation and diagnostics; ordinary play needs none of them.
+Run `./Driftwood --help` for the exact reference shipped by the current build. Options below are useful for custom launches, automation and diagnostics; ordinary play needs none of them.
 
 ## Opening a world
 
@@ -31,7 +31,7 @@ Run `Driftwood.exe --help` for the exact reference shipped by the current build.
 | `--pack-matrix <folder>` | Classify every top-level archive in a private compatibility corpus. |
 | `--atlas` | With `--pack`, measure the cells in a legacy `terrain.png` atlas. |
 | `--creatures [folder]` | Report which optional creature skeletons and pack skins resolve. |
-| `--creature-geometry <folder>` | Remember and use a folder of optional Bedrock geometry. |
+| `--creature-geometry <folder>` | Remember and use a folder of optional creature geometry from an installed copy of the reference client. |
 
 See [[Texture Packs]], [[Skins]], [[Audio and Sound Packs]] and [[Creatures and Spawning]] for behavior and safety details.
 

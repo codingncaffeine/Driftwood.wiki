@@ -1,8 +1,22 @@
 # World, biomes and fluids
 
-Every world is a deterministic seed plus player changes. Terrain is 384 blocks tall, from y −256 to 127, with sea level at y 62 and 318 blocks below it. The ordinary underground gives way to deepstone, the Hollows and finally the lava-rich Emberdeep. Surface streaming follows the terrain while a smaller volume follows the player underground, so descending does not keep entire unseen columns loaded.
+Every world is a deterministic seed plus player changes. Sea level is y 62 and the floor of the world is y −256.
+
+## Terrain
+
+New worlds use the current terrain. Plains and valleys run up to snow-capped mountains, and the world's top rises to y 255. Rivers are carved through the land, nearly half the surface is sea, and steep ground shows bare rock. Terraced cliffs have overhangs cut back under their lips, and trees grow round crowns. A new world looks outward from the origin for dry land to start on.
+
+Worlds made before this keep the terrain they were made with: 384 blocks tall, from y −256 to 127. The version is saved with each world, so updating never reshapes one. The ordinary underground gives way to deepstone, the Hollows and finally the lava-rich Emberdeep. Surface streaming follows the terrain while a smaller volume follows the player underground, so descending does not keep entire unseen columns loaded.
 
 Thirteen named biomes are classified from temperature, moisture, terrain and coast conditions. Meadows, woods, shores, dunes, marshes, snowfields, tundra, cherry groves, highlands, seas and related transitions affect surface material, plants, decoration and weather. Caves, seams, boulders, fallen logs and ruins are generated consistently across chunk borders.
+
+What grows wild:
+
+- **Meadows:** grass, flowers, wild carrots, potatoes and beetroot, berry bushes, pumpkins and melons.
+- **Trees:** some trees carry a bee nest under the crown, cherry trees more often. Driftoaks in warm, wet country hang cocoa pods on their trunks.
+- **The sea floor:** seagrass meadows in the shallows, and kelp forests where the sea is six or more deep and does not freeze.
+- **Dry and wet margins:** cactus and dead bushes on hot dry sand, and marsh reeds at the waterline in soaked country.
+- **Underground:** glowcaps below the glow floor, mushrooms, moss and cobwebs.
 
 Water and lava flow downward and decay sideways. A generated lake, river or ocean with enough connected source cells acts as a reservoir: excavating a directly connected hole lets the large body fill it to the body's level. Player-built puddles remain ordinary finite flow. Removing a feed drains derived fluid, and flowing cells are recomputed rather than written into the save.
 

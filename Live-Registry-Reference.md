@@ -1,5 +1,5 @@
-<!-- Generated from Driftwood Core 0.3.0; regenerate with --magic-reference. -->
-> **Release reference — Driftwood v0.3.0.** Counts below come from the live game registries.
+<!-- Generated from Driftwood Core 0.7.1; regenerate with --magic-reference. -->
+> **Release reference — Driftwood v0.7.1.** Counts below come from the live game registries.
 
 # Live registry reference
 
@@ -10,15 +10,15 @@ creature/drop, control, setting, structure, trade and magic identifiers are expo
 
 | Registry | Rows |
 | --- | ---: |
-| Block states | 1550 |
-| Gameplay items | 332 |
-| Crafting recipes | 304 |
-| Smelting recipes | 19 |
-| Creature kinds | 24 |
-| Creature drop rules | 22 |
-| Authored site kinds | 5 |
+| Block states | 1819 |
+| Gameplay items | 491 |
+| Crafting recipes | 389 |
+| Smelting recipes | 26 |
+| Creature kinds | 40 |
+| Creature drop rules | 50 |
+| Authored site kinds | 8 |
 | Resident trade offers | 9 |
-| Keyboard actions | 29 |
+| Keyboard actions | 31 |
 | Controller actions | 15 |
 | Initial spells | 19 |
 
